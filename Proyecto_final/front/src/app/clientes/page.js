@@ -8,8 +8,8 @@ import"@/styles/clientes.css";
 // };
 
 // export default async function Novedades() {
-// //   const data = await fetch(`${process.env.API_BASE_URL}/api/novedades`, { cache: 'no-store' });
-// const data = await fetch('http://localhost:3001/api/novedades')
+//   const data = await fetch(`${process.env.API_BASE_URL}/api/novedades`, { cache: 'no-store' });
+// // const data = await fetch('http://localhost:3001/api/novedades')
 //   const novedades = await data.json();
 //   return (
 //     <section className="holder">
